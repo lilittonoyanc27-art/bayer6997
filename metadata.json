@@ -1,0 +1,6 @@
+{
+  "name": "Armenian-Spanish Phrases & Word Game",
+  "description": "An interactive language learning application to learn Spanish from Armenian sentences with a word guessing card game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
